@@ -3,45 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portafolio - [Angelina]</title>
+  <title>Portafolio - Angelina García</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
-    header { background: #1e293b; color: white; padding: 40px 20px; text-align: center; }
-    main { max-width: 800px; margin: 30px auto; padding: 0 20px; }
-    section { background: white; padding: 25px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-    h2 { color: #1e293b; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }
-    .proyecto { background: #f8fafc; padding: 15px; border-left: 4px solid #2563eb; margin-bottom: 12px; }
-    a { color: #2563eb; text-decoration: none; font-weight: bold; }
+    :root {
+      --neon-pink: #ff2a85;
+      --hot-pink: #ff5ca8;
+      --soft-pink: #ffd6e8;
+      --marble-white: #fff9fc;
+      --ink-dark: #240919;
+      --ink-muted: #5c2846;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      margin: 0;
+      color: var(--ink-dark);
+      min-height: 100vh;
+      /* Mármol rosa y blanco en el fondo */
+      background-color: #ffe6f2;
+      background-image:
+        radial-gradient(ellipse at 15% 15%, rgba(255, 255, 255, 0.9) 0%, transparent 45%),
+        radial-gradient(ellipse at 85% 20%, rgba(255, 182, 217, 0.75) 0%, transparent 50%),
+        radial-gradient(ellipse at 75% 80%, rgba(255, 255, 255, 0.85) 0%, transparent 48%),
+        linear-gradient(125deg, transparent 22%, rgba(255, 42, 133, 0.14) 24%, rgba(255, 255, 255, 0.7) 26%, transparent 29%),
+        linear-gradient(215deg, transparent 48%, rgba(219, 39, 119, 0.16) 50%, rgba(255, 255, 255, 0.8) 52%, transparent 55%),
+        linear-gradient(150deg, #ffd9eb 0%, #fff5fa 50%, #ffcce4 100%);
+      background-attachment: fixed;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1b0613 0%, #3b0927 55%, #1b0613 100%);
+      color: #ffffff;
+      padding: 48px 20px;
+      text-align: center;
+      border-bottom: 4px solid var(--neon-pink);
+      box-shadow: 0 0 25px rgba(255, 42, 133, 0.55);
+      position: relative;
+    }
+
+    .bratz-tag {
+      display: inline-block;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #ff99c8;
+      border: 1.5px solid var(--neon-pink);
+      background: rgba(255, 42, 133, 0.16);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      box-shadow: 0 0 12px rgba(255, 42, 133, 0.45);
+    }
+
+    header h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      margin: 6px 0 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #ffffff;
+      text-shadow:
+        0 0 8px rgba(255, 42, 133, 0.9),
+        0 0 22px rgba(255, 42, 133, 0.65),
+        2px 2px 0px var(--neon-pink);
+    }
+
+    header p {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: #ffd6e8;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 34px auto 50px;
+      padding: 0 20px;
+    }
+
+    /* Cuadros con efecto mármol rosa y blanco + borde neón */
+    section {
+      background-color: var(--marble-white);
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.95) 0%, transparent 42%),
+        radial-gradient(circle at 88% 25%, rgba(255, 194, 224, 0.55) 0%, transparent 46%),
+        linear-gradient(135deg, transparent 30%, rgba(255, 42, 133, 0.12) 32%, rgba(255, 255, 255, 0.85) 34%, transparent 37%),
+        linear-gradient(225deg, transparent 60%, rgba(244, 114, 182, 0.16) 62%, rgba(255, 255, 255, 0.9) 64%, transparent 67%);
+      padding: 28px 30px;
+      border-radius: 20px;
+      margin-bottom: 26px;
+      border: 2px solid #ff70b8;
+      box-shadow:
+        0 0 14px rgba(255, 42, 133, 0.35),
+        0 10px 24px rgba(36, 9, 25, 0.12);
+    }
+
+    h2 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.55rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--neon-pink);
+      text-shadow: 0 0 10px rgba(255, 42, 133, 0.25);
+      border-bottom: 2.5px solid #ff99c8;
+      padding-bottom: 8px;
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    p {
+      line-height: 1.65;
+      color: var(--ink-muted);
+      margin: 0 0 12px;
+    }
+
+    .proyecto {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(255, 224, 238, 0.85));
+      padding: 18px 20px;
+      border-left: 5px solid var(--neon-pink);
+      border-top: 1px solid rgba(255, 112, 184, 0.5);
+      border-right: 1px solid rgba(255, 112, 184, 0.5);
+      border-bottom: 1px solid rgba(255, 112, 184, 0.5);
+      border-radius: 14px;
+      margin-bottom: 16px;
+      box-shadow: 0 0 12px rgba(255, 42, 133, 0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .proyecto:last-child {
+      margin-bottom: 0;
+    }
+
+    .proyecto:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 18px rgba(255, 42, 133, 0.45);
+    }
+
+    .proyecto h3 {
+      font-family: 'Fredoka', sans-serif;
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      color: var(--ink-dark);
+    }
+
+    .proyecto p {
+      margin: 0;
+    }
+
+    a {
+      color: var(--neon-pink);
+      text-decoration: none;
+      font-weight: 800;
+      text-shadow: 0 0 8px rgba(255, 42, 133, 0.2);
+    }
+
+    a:hover {
+      color: #c8005b;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
   <header>
-    <h1>[Angelina Garcia]</h1>
-    <p>[Ing.en rv y diseño de videojuegos] | [Sección 2]</p>
+    <span class="bratz-tag">3D · RV · Game Dev</span>
+    <h1>Angelina García</h1>
+    <p>Ing. en RV y Diseño de Videojuegos | Sección 2</p>
   </header>
 
   <main>
     <section>
       <h2>Sobre mí</h2>
-      <p>Hola, soy [Angelina]. Estudio [Ing. en RV] y me interesa el desarrollo web y la tecnología. Este es mi portafolio personal.</p>
+      <p>Hola, soy Angelina. Estudio Ingeniería en Realidad Virtual y Diseño de Videojuegos y me apasionan el modelado 3D, el desarrollo web y la tecnología. Este es mi portafolio personal.</p>
     </section>
 
     <section>
       <h2>Proyectos</h2>
       <div class="proyecto">
-        <h3>Proyecto 1: [modelado de anillo de estrella]</h3>
-        <p>[el modelado de un anillo basico con un sello gruezo en forma de estrella hecho en blender.]</p>
+        <h3>Proyecto 1: Modelado de anillo de estrella</h3>
+        <p>Modelado de un anillo básico con un sello grueso en forma de estrella hecho en Blender.</p>
       </div>
       <div class="proyecto">
-        <h3>Proyecto 2: [modelo de base de una cadena convencional .]</h3>
-        <p>[modele una cadena hecho en blender .]</p>
+        <h3>Proyecto 2: Modelo base de una cadena convencional</h3>
+        <p>Modelado base de una cadena convencional hecho en Blender.</p>
       </div>
     </section>
 
     <section>
       <h2>Contacto</h2>
-      <p>Correo: <a href="mailto:[tu-correo@ejemplo.com]">[gangelina@pregrado.ubo.cl]</a></p>
-      <p>GitHub: <a href="https://github.com/[tu-usuario-github]" target="_blank">github.com/[gangelina-alt]</a></p>
+      <p>Correo: <a href="mailto:gangelina@pregrado.ubo.cl">gangelina@pregrado.ubo.cl</a></p>
+      <p>GitHub: <a href="https://github.com/gangelina-alt" target="_blank" rel="noopener noreferrer">github.com/gangelina-alt</a></p>
     </section>
   </main>
 </body>
