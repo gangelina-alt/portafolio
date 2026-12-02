@@ -46,18 +46,35 @@
       border-bottom: 4px solid var(--neon-pink);
       box-shadow: 0 0 25px rgba(255, 42, 133, 0.55);
       position: relative;
+      overflow: hidden;
+    }
+
+    .pompon-deco {
+      display: inline-block;
+      margin: 0 6px;
+      filter: drop-shadow(0 0 8px rgba(255, 42, 133, 0.8));
+      animation: bouncePom 2.4s ease-in-out infinite;
+    }
+
+    .pompon-deco:nth-child(2) {
+      animation-delay: 0.35s;
+    }
+
+    @keyframes bouncePom {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-5px) scale(1.08); }
     }
 
     .bratz-tag {
       display: inline-block;
       font-family: 'Fredoka', sans-serif;
-      font-size: 0.8rem;
-      letter-spacing: 2px;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: #ff99c8;
       border: 1.5px solid var(--neon-pink);
       background: rgba(255, 42, 133, 0.16);
-      padding: 5px 14px;
+      padding: 6px 16px;
       border-radius: 999px;
       margin-bottom: 12px;
       box-shadow: 0 0 12px rgba(255, 42, 133, 0.45);
@@ -65,7 +82,7 @@
 
     header h1 {
       font-family: 'Fredoka', sans-serif;
-      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      font-size: clamp(2rem, 5vw, 3.1rem);
       margin: 6px 0 10px;
       letter-spacing: 1px;
       text-transform: uppercase;
@@ -89,21 +106,35 @@
       padding: 0 20px;
     }
 
-    /* Cuadros con efecto mármol rosa y blanco + borde neón */
+    /* Cuadros con efecto mármol rosa y blanco + borde neón + moño superior */
     section {
+      position: relative;
       background-color: var(--marble-white);
       background-image:
         radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.95) 0%, transparent 42%),
         radial-gradient(circle at 88% 25%, rgba(255, 194, 224, 0.55) 0%, transparent 46%),
         linear-gradient(135deg, transparent 30%, rgba(255, 42, 133, 0.12) 32%, rgba(255, 255, 255, 0.85) 34%, transparent 37%),
         linear-gradient(225deg, transparent 60%, rgba(244, 114, 182, 0.16) 62%, rgba(255, 255, 255, 0.9) 64%, transparent 67%);
-      padding: 28px 30px;
+      padding: 32px 30px 28px;
       border-radius: 20px;
-      margin-bottom: 26px;
+      margin-bottom: 30px;
       border: 2px solid #ff70b8;
       box-shadow:
         0 0 14px rgba(255, 42, 133, 0.35),
         0 10px 24px rgba(36, 9, 25, 0.12);
+    }
+
+    .bow-badge {
+      position: absolute;
+      top: -15px;
+      right: 22px;
+      background: linear-gradient(135deg, #ff2a85, #ff85c0);
+      color: #ffffff;
+      font-size: 1.05rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 14px rgba(255, 42, 133, 0.65);
     }
 
     h2 {
@@ -169,38 +200,57 @@
       color: #c8005b;
       text-decoration: underline;
     }
+
+    footer {
+      text-align: center;
+      padding: 10px 20px 36px;
+      color: var(--ink-muted);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
   </style>
 </head>
 <body>
   <header>
-    <span class="bratz-tag">3D · RV · Game Dev</span>
-    <h1>Angelina García</h1>
-    <p>Ing. en RV y Diseño de Videojuegos | Sección 2</p>
+    <div class="bratz-tag">
+      <span class="pompon-deco">🎀</span>
+      3D · RV · Game Dev
+      <span class="pompon-deco">🩷</span>
+    </div>
+    <h1>🎀 Angelina García 🎀</h1>
+    <p>🩷 Ing. en RV y Diseño de Videojuegos | Sección 2 🩷</p>
   </header>
 
   <main>
     <section>
-      <h2>Sobre mí</h2>
-      <p>Hola, soy Angelina. Estudio Ingeniería en Realidad Virtual y Diseño de Videojuegos y me apasionan el modelado 3D, el desarrollo web y la tecnología. Este es mi portafolio personal.</p>
+      <span class="bow-badge" aria-hidden="true">🎀 🩷</span>
+      <h2>🎀 Sobre mí</h2>
+      <p>🩷 Hola, soy Angelina. Estudio Ingeniería en Realidad Virtual y Diseño de Videojuegos y me apasionan el modelado 3D, el desarrollo web y la tecnología. Este es mi portafolio personal.</p>
     </section>
 
     <section>
-      <h2>Proyectos</h2>
+      <span class="bow-badge" aria-hidden="true">🩷 🎀</span>
+      <h2>🎀 Proyectos</h2>
       <div class="proyecto">
-        <h3>Proyecto 1: Modelado de anillo de estrella</h3>
+        <h3>🎀 Proyecto 1: Modelado de anillo de estrella 🩷</h3>
         <p>Modelado de un anillo básico con un sello grueso en forma de estrella hecho en Blender.</p>
       </div>
       <div class="proyecto">
-        <h3>Proyecto 2: Modelo base de una cadena convencional</h3>
+        <h3>🩷 Proyecto 2: Modelo base de una cadena convencional 🎀</h3>
         <p>Modelado base de una cadena convencional hecho en Blender.</p>
       </div>
     </section>
 
     <section>
-      <h2>Contacto</h2>
-      <p>Correo: <a href="mailto:gangelina@pregrado.ubo.cl">gangelina@pregrado.ubo.cl</a></p>
-      <p>GitHub: <a href="https://github.com/gangelina-alt" target="_blank" rel="noopener noreferrer">github.com/gangelina-alt</a></p>
+      <span class="bow-badge" aria-hidden="true">🎀 🩷</span>
+      <h2>🎀 Contacto</h2>
+      <p>🩷 Correo: <a href="mailto:gangelina@pregrado.ubo.cl">gangelina@pregrado.ubo.cl</a></p>
+      <p>🎀 GitHub: <a href="https://github.com/gangelina-alt" target="_blank" rel="noopener noreferrer">github.com/gangelina-alt</a></p>
     </section>
   </main>
+
+  <footer>
+    🎀 🩷 🎀 Hecho con estilo Bratz por Angelina García 🎀 🩷 🎀
+  </footer>
 </body>
 </html>
